@@ -1,0 +1,11 @@
+# Publish only these reviewed application files. Never add student data.
+*
+!.gitignore
+!grader.py
+!ui.html
+!test_grader.py
+!起動-Mac.command
+!start-windows.bat
+!start-linux.sh
+!README.md
+!LICENSE
